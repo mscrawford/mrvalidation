@@ -7,7 +7,6 @@
 #' @author Kristine Karstens
 #' @seealso
 #' \code{\link[mrcommons]{calcSOM}}
-#' \code{\link{calcValidSOCStocks}}
 #' @examples
 #' \dontrun{
 #' calcOutput("ValidSOCDensity")
