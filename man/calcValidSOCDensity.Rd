@@ -23,7 +23,6 @@ calcOutput("ValidSOCDensity")
 }
 \seealso{
 \code{\link[mrcommons]{calcSOM}}
-\code{\link{calcValidSOCStocks}}
 }
 \author{
 Kristine Karstens
